@@ -50,6 +50,8 @@ jobs:
       - name: Run Leia Tests
         uses: lando/run-leia-action@v2
         with:
+          # Production installs omit devDependencies; keep the fallback aligned with package-lock.json.
+          version: '1.0.0-beta.4'
           leia-test: "./${{ matrix.leia-test }}/README.md"
           cleanup-header: "Destroy tests"
           shell: bash

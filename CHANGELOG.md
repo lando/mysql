@@ -1,6 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
-* Fixed MySQL 8.4 startup failure caused by setting removed `default_authentication_plugin` variable [#69](https://github.com/lando/mysql/issues/69) [#72](https://github.com/lando/mysql/issues/72)
+* Fixed MySQL 8.4 startup failures by omitting `MYSQL_AUTHENTICATION_PLUGIN` when no authentication plugin is configured [#69](https://github.com/lando/mysql/issues/69) [#72](https://github.com/lando/mysql/issues/72)
+* Updated bundled `lodash` from `4.17.21` to `4.17.23`
 
 ## v1.6.0 - [August 31, 2025](https://github.com/lando/mysql/releases/tag/v1.6.0)
 
